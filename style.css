@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.top-header {
+    height: 60px;
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-left i,
+.header-right i {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.header-center h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Sidebar */
+.sidebar {
+    position:fixed;
+    top: 60px;
+    left: -260px;
+    width: 260px;
+    height: calc(100vh - 60px);
+    background: #1e293b;
+    color: #fff;
+    padding: 20px;
+    transition: 0.3s;
+    z-index: 2;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 15px 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbdc;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: #334155;
+    color: #fff;
+}
+
+.logout {
+    color: #f87171;
+}
+
+/* Content */
+.content {
+    margin-top: 60px;
+    padding: 30px;
+}
+/* css */
+.header-right a
+{
+   color:white;
+}
+
+/*imageslider css*/
+/* SLIDER */
+.slider {
+    position: relative;
+    margin-top: 60px; /* below fixed header */
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.slides {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+/* Buttons */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.prev:hover, .next:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .slider {
+        height: 250px;
+    }
+}
+
+
+/* link image*/
+/* TOURISM SLIDER SECTION */
+.tour-slider-section {
+    margin-top: 70px;
+    padding: 20px;
+}
+
+/* Image Slider */
+.dest-section {
+    margin-top: 70px;
+    padding: 20px;
+}
+
+/* Slider */
+.dest-slider-box {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.dest-slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.active-dest {
+    display: block;
+}
+
+.dest-prev, .dest-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.dest-prev { left: 15px; }
+.dest-next { right: 15px; }
+
+/* Grid Layout */
+.dest-grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.dest-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.dest-card:hover {
+    transform: translateY(-5px);
+}
+
+.dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.dest-text {
+    padding: 15px;
+}
+
+.dest-text h3 {
+    margin-bottom: 10px;
+}
+
+.dest-text ul {
+    padding-left: 18px;
+}
+
+.dest-text li {
+    margin-bottom: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dest-slider-box {
+        height: 240px;
+    }
+}

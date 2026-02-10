@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BVS Tamii Tourism</title>
+    <link rel="stylesheet" href="innerkerala.css">
+</head>
+<body>
+
+<h1 class="store-heading">Kerala Places</h1>
+
+<div class="basket-summary">
+    🛍  Number Of Selected Places: <span id="itemCounter">0</span> |
+    💰 Total Amount: ₹<span id="priceCounter">0</span>
+</div>
+
+<div class="product-wrapper">
+
+    <!-- Product 1 -->
+    <div class="item-box">
+        <img src="kermunnar.jpg" class="item-photo">
+        <h2 class="item-title">MUNNAR</h2>
+        <p class="item-cost" data-rate="999">₹999</p>
+        <button class="add-btn" onclick="addItem(this)">Add Place</button>
+        <button class="remove-btn" onclick="removeItem(this)">Remove Place</button>
+    </div>
+    <div class="item-box">
+        <img src="kerkochi.jpg" class="item-photo">
+        <h2 class="item-title">KOCHI</h2>
+        <p class="item-cost" data-rate="1200">₹1200</p>
+        <button class="add-btn" onclick="addItem(this)">Add Place</button>
+        <button class="remove-btn" onclick="removeItem(this)">Remove Place</button>
+    </div>
+    <div class="item-box">
+        <img src="kervarkala.jpg" class="item-photo">
+        <h2 class="item-title">VARKALA</h2>
+        <p class="item-cost" data-rate="500">₹500</p>
+        <button class="add-btn" onclick="addItem(this)">Add Place</button>
+        <button class="remove-btn" onclick="removeItem(this)">Remove Place</button>
+    </div>
+    <div class="item-box">
+        <img src="kerthekkady.jpg" class="item-photo">
+        <h2 class="item-title">KERTHEKKADY</h2>
+        <p class="item-cost" data-rate="999">₹999</p>
+        <button class="add-btn" onclick="addItem(this)">Add Place</button>
+        <button class="remove-btn" onclick="removeItem(this)">Remove Place</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="item-box">
+        <img src="kerwayanad.jpg" class="item-photo">
+        <h2 class="item-title">WAYANAD</h2>
+        <p class="item-cost" data-rate="1299">₹1299</p>
+        <button class="add-btn" onclick="addItem(this)">Add Place</button>
+        <button class="remove-btn" onclick="removeItem(this)">Remove Place</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="item-box">
+        <img src="kerathirapally.jpg" class="item-photo">
+        <h2 class="item-title">ATHIRAPALLY</h2>
+        <p class="item-cost" data-rate="1499">₹1499</p>
+        <button class="add-btn" onclick="addItem(this)">Add Place</button>
+        <button class="remove-btn" onclick="removeItem(this)">Remove Place</button>
+    </div>
+
+</div>
+
+<script src="innerscript.js"></script>
+</body>
+</html>
